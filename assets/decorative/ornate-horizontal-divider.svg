@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 26" fill="none" aria-hidden="true" focusable="false">
+  <!-- Long ornamental divider: symmetric scrolls converging on a centre medallion.
+       Mirrors the flourishes framing the logo wordmark. -->
+  <g stroke="#FED85E" stroke-width="1.5" stroke-linecap="round" fill="none">
+    <line x1="14" y1="13" x2="110" y2="13"/>
+    <line x1="190" y1="13" x2="286" y2="13"/>
+    <path d="M110 13 c10 0 12 -7 20 -7 c7 0 9 5 5 9"/>
+    <path d="M190 13 c-10 0 -12 -7 -20 -7 c-7 0 -9 5 -5 9"/>
+    <path d="M110 13 c10 0 12 7 20 7 c7 0 9 -5 5 -9"/>
+    <path d="M190 13 c-10 0 -12 7 -20 7 c-7 0 -9 -5 -5 -9"/>
+    <path d="M14 13 c-5 0 -8 -3 -8 -6 M286 13 c5 0 8 -3 8 -6"/>
+    <path d="M150 4 L160 13 L150 22 L140 13 Z"/>
+  </g>
+  <circle cx="150" cy="13" r="2.4" fill="#F10104"/>
+  <g fill="#FED85E"><circle cx="110" cy="13" r="1.6"/><circle cx="190" cy="13" r="1.6"/></g>
+</svg>

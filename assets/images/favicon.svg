@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Capilano Barbershop">
+  <!-- Favicon: Capilano Barbershop monogram. Black field, gold frame, red "C". -->
+  <rect width="64" height="64" rx="10" fill="#000000"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="8" fill="none" stroke="#FED85E" stroke-width="2.5"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="42" fill="#F10104">C</text>
+</svg>

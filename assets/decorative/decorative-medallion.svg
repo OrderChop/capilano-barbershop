@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" aria-hidden="true" focusable="false">
+  <!-- Crest medallion: double ring enclosing crossed razors, with small star
+       accents. A compact emblem drawn from the logo's motifs (footer use). -->
+  <g stroke="#FED85E" stroke-width="1.5" fill="none">
+    <circle cx="40" cy="40" r="30"/>
+    <circle cx="40" cy="40" r="25"/>
+  </g>
+  <g stroke="#FED85E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(40 42) rotate(45)">
+      <path d="M-15 0 Q -1 -2.6 13 0 Q -1 2.6 -15 0 Z"/>
+      <line x1="13" y1="0" x2="17" y2="0"/>
+    </g>
+    <g transform="translate(40 42) rotate(-45)">
+      <path d="M-15 0 Q -1 -2.6 13 0 Q -1 2.6 -15 0 Z"/>
+      <line x1="13" y1="0" x2="17" y2="0"/>
+    </g>
+  </g>
+  <circle cx="40" cy="42" r="2" fill="#F10104"/>
+  <g fill="#FED85E">
+    <path d="M40 12 l2 4 -2 4 -2 -4 z"/>
+    <circle cx="16" cy="40" r="1.4"/><circle cx="64" cy="40" r="1.4"/>
+  </g>
+</svg>

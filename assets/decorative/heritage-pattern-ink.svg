@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true" focusable="false">
+  <!-- Same arabesque lattice, dark-ink variant for light backgrounds. -->
+  <g stroke="#14110f" stroke-width="1.6" stroke-linejoin="round" fill="none">
+    <path d="M60 34 L74 46 L86 60 L74 74 L60 86 L46 74 L34 60 L46 46 Z"/>
+    <path d="M60 42 L78 60 L60 78 L42 60 Z"/>
+    <path d="M60 34 V0 M60 86 V120 M34 60 H0 M86 60 H120"/>
+    <path d="M0 0 L34 34 M120 0 L86 34 M0 120 L34 86 M120 120 L86 86"/>
+    <path d="M60 8 l7 8 -7 8 -7 -8 z"/>
+    <path d="M8 60 l8 -7 8 7 -8 7 z"/>
+    <path d="M112 60 l-8 -7 -8 7 8 7 z"/>
+    <path d="M60 112 l7 -8 -7 -8 -7 8 z"/>
+  </g>
+  <g fill="#14110f">
+    <circle cx="60" cy="60" r="2.6"/>
+    <circle cx="0" cy="0" r="2.2"/><circle cx="120" cy="0" r="2.2"/>
+    <circle cx="0" cy="120" r="2.2"/><circle cx="120" cy="120" r="2.2"/>
+  </g>
+</svg>

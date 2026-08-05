@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO ============ -->
+  <title>Capilano Barbershop | Haircuts &amp; Barber Services in Edmonton</title>
+  <meta name="description" content="Visit Capilano Barbershop at 7465 101 Ave NW in Edmonton for professional haircuts, beard grooming, and dependable barber service seven days a week. Walk-ins welcome.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- CANONICAL — replace with the live domain once known (PLACEHOLDER) -->
+  <link rel="canonical" href="https://www.capilanobarbershop.ca/">
+
+  <!-- ============ Open Graph ============ -->
+  <meta property="og:type" content="business.business">
+  <meta property="og:title" content="Capilano Barbershop | Haircuts &amp; Barber Services in Edmonton">
+  <meta property="og:description" content="Professional haircuts, beard grooming, and dependable barber service in southeast Edmonton. Walk-ins welcome.">
+  <meta property="og:locale" content="en_CA">
+  <!-- OG URL / IMAGE — replace with live domain (PLACEHOLDER) -->
+  <meta property="og:url" content="https://www.capilanobarbershop.ca/">
+  <meta property="og:image" content="assets/images/web/hero-two-barbers.jpg">
+  <meta property="og:image:alt" content="Barbers at work inside Capilano Barbershop">
+
+  <!-- ============ Twitter ============ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Capilano Barbershop | Haircuts &amp; Barber Services in Edmonton">
+  <meta name="twitter:description" content="Professional haircuts, beard grooming, and dependable barber service in southeast Edmonton. Walk-ins welcome.">
+  <meta name="twitter:image" content="assets/images/web/hero-two-barbers.jpg">
+
+  <!-- ============ Favicon ============ -->
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- ============ Fonts (with system fallbacks in CSS) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=Rye&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ============ Structured data: LocalBusiness / HairSalon ============
+       Only factual, supplied information is included below.
+       No ratings, reviews, coordinates, or founding dates are asserted. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Capilano Barbershop",
+    "description": "Neighbourhood barbershop in Edmonton offering professional haircuts, beard grooming, and hot shaves. Walk-ins welcome.",
+    "image": "assets/images/capilano-barbershop-logo.jpg",
+    "logo": "assets/images/capilano-barbershop-logo.jpg",
+    "url": "https://www.capilanobarbershop.ca/",
+    "telephone": "+1-587-490-2785",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7465 101 Ave NW",
+      "addressLocality": "Edmonton",
+      "addressRegion": "AB",
+      "postalCode": "T6A 3Z5",
+      "addressCountry": "CA"
+    },
+    "areaServed": "Edmonton, Alberta",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "18:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "17:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       1. STATUS / ANNOUNCEMENT STRIP
+       Live open/closed status is computed in script.js using the
+       America/Edmonton time zone. Static fallback text below keeps
+       the strip meaningful if JavaScript is disabled.
+       NOTE: Holiday hours may differ (see script.js comment).
+  ============================================================ -->
+  <div class="statusbar" id="statusbar">
+    <div class="statusbar__inner">
+      <p class="statusbar__status" id="openStatus" aria-live="polite">
+        <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+        <span id="statusText">Open seven days a week</span>
+      </p>
+      <p class="statusbar__note">
+        <span class="statusbar__pill">Walk-Ins Welcome</span>
+        <a href="tel:+15874902785">Call 587-490-2785</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       2. HEADER
+  ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Capilano Barbershop — home">
+        <img class="brand__logo" src="assets/images/capilano-barbershop-logo.jpg"
+             width="714" height="286" alt="Capilano Barbershop logo">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#hours">Hours</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Book Online: destination is set in ONE place — BOOKING_URL in script.js.
+             Until then this is an inert placeholder. All [data-booking] links behave the same. -->
+        <a class="btn btn--primary nav__cta" href="#booking-coming-soon" data-booking>Book Online</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu panel -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <div class="mobile-menu__overlay" data-close-menu></div>
+    <nav class="mobile-menu__panel" aria-label="Mobile">
+      <div class="mobile-menu__head">
+        <img class="mobile-menu__logo" src="assets/images/capilano-barbershop-logo.jpg"
+             width="714" height="286" alt="Capilano Barbershop logo">
+        <button class="mobile-menu__close" id="menuClose" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="mobile-menu__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-menu__actions">
+        <a class="btn btn--outline" href="tel:+15874902785">Call 587-490-2785</a>
+        <!-- Booking placeholder (TBA) -->
+        <a class="btn btn--primary" href="#booking-coming-soon" data-booking>Book Online</a>
+      </div>
+      <!-- Decorative barber-pole detail (logo-inspired) -->
+      <div class="mobile-menu__ornament deco" aria-hidden="true"></div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ============================================================
+         3. HERO
+    ============================================================ -->
+    <section class="hero">
+      <div class="hero__media">
+        <!-- Hero image is eager-loaded (above the fold) to protect LCP. -->
+        <img class="hero__img" src="assets/images/web/hero-two-barbers.jpg"
+             width="1920" height="1440" alt="Two barbers cutting clients' hair inside Capilano Barbershop"
+             fetchpriority="high">
+      </div>
+      <div class="hero__content">
+        <!-- Decorative Capilano arch accent (logo-inspired) -->
+        <span class="hero__arch deco" aria-hidden="true"></span>
+        <p class="eyebrow eyebrow--light">Capilano · Edmonton</p>
+        <h1 class="hero__title">Look Sharp.<br>Feel Confident.</h1>
+        <!-- Decorative flourish supporting the headline -->
+        <span class="hero__flourish deco" aria-hidden="true"></span>
+        <p class="hero__lead">Classic barbering, clean modern cuts, and careful attention to every detail. Visit Capilano Barbershop for dependable grooming in the heart of southeast Edmonton.</p>
+        <div class="hero__actions">
+          <!-- Booking placeholder (TBA) -->
+          <a class="btn btn--primary" href="#booking-coming-soon" data-booking>Book Online</a>
+          <a class="btn btn--ghost" href="#services">View Services</a>
+        </div>
+        <div class="hero__meta">
+          <a class="hero__phone" href="tel:+15874902785">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z"/></svg>
+            Call 587-490-2785
+          </a>
+          <span class="hero__addr">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z"/></svg>
+            7465 101 Ave NW, Edmonton
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. VALUE STRIP
+    ============================================================ -->
+    <section class="values" aria-label="What we offer">
+      <ul class="values__list">
+        <li class="values__item">Precision Cuts</li>
+        <li class="values__item">Professional Grooming</li>
+        <li class="values__item">Seven Days a Week</li>
+        <li class="values__item">Walk-Ins Welcome</li>
+      </ul>
+    </section>
+
+    <!-- ============================================================
+         5. SERVICES &amp; PRICING
+         Services and prices are taken exactly from the supplied
+         price list (servicesfile.pdf). No categories or per-item
+         descriptions were provided, so none are invented.
+    ============================================================ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Services</p>
+          <h2 class="section__title">Professional Grooming, Done Properly.</h2>
+          <p class="section__intro">From clean, dependable cuts to detailed beard work, every service is delivered with care, precision, and respect for your personal style.</p>
+        </div>
+
+        <ul class="menu" role="list">
+          <li class="menu__row">
+            <span class="menu__name">Men's Haircut</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$24</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Senior's Haircut</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$21</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Children's Haircut</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$22</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Skin Fade</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$26</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Long Hair</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$26</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Beard Trim</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$15</span>
+          </li>
+          <li class="menu__row">
+            <span class="menu__name">Hot Shave</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$20</span>
+          </li>
+          <li class="menu__row">
+            <!-- PDF lists this price as "$07". Interpreted as $7.00 — confirm with shop. -->
+            <span class="menu__name">Wax</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__price">$7</span>
+          </li>
+        </ul>
+
+        <p class="menu__note">Questions about a service? Call us and we&rsquo;ll help you choose the right appointment.</p>
+
+        <div class="section__actions">
+          <!-- Booking placeholder (TBA) -->
+          <a class="btn btn--primary" href="#booking-coming-soon" data-booking>Book Online</a>
+          <a class="btn btn--outline" href="tel:+15874902785">Call the Shop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. ABOUT
+    ============================================================ -->
+    <section class="section about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <img class="about__img" src="assets/images/web/about-barber.jpg"
+               width="975" height="1300" loading="lazy"
+               alt="A Capilano Barbershop barber smiling while cutting a client's hair">
+        </div>
+        <div class="about__body">
+          <p class="eyebrow">Your Neighbourhood Barbershop</p>
+          <h2 class="section__title title-flourish">Good Barbering Never Goes Out of Style.</h2>
+          <p>Capilano Barbershop is a local Edmonton shop focused on quality cuts, careful grooming, and straightforward service. Whether you are maintaining your regular style, preparing for an important occasion, or ready for a fresh change, our goal is simple: make sure you leave looking clean, confident, and put together.</p>
+          <p>We believe a great barbershop should feel comfortable, dependable, and personal. No unnecessary fuss. Just professional work, attention to detail, and a result that suits you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. WHY CHOOSE CAPILANO
+    ============================================================ -->
+    <section class="section why">
+      <!-- Grand ornate section frame (logo-inspired) -->
+      <div class="section-frame deco" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Why Capilano</p>
+          <h2 class="section__title">Barbering Built Around the Details.</h2>
+        </div>
+        <ul class="why__grid" role="list">
+          <li class="why__card">
+            <span class="why__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5L20 20M8.5 15.5L20 4"/></g></svg>
+            </span>
+            <h3 class="why__title">Precision</h3>
+            <p>Careful finishing and attention to the details that make a cut look complete.</p>
+          </li>
+          <li class="why__card">
+            <span class="why__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 4.5L19 8l-3.5 3.4.8 4.9L12 14l-4.3 2.3.8-4.9L5 8l4.8-.5z"/></g></svg>
+            </span>
+            <h3 class="why__title">Personal Style</h3>
+            <p>A good cut should work with your features, preferences, and everyday routine.</p>
+          </li>
+          <li class="why__card">
+            <span class="why__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></g></svg>
+            </span>
+            <h3 class="why__title">Professional Service</h3>
+            <p>Straightforward, respectful service in a clean and welcoming environment.</p>
+          </li>
+          <li class="why__card">
+            <span class="why__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></svg>
+            </span>
+            <h3 class="why__title">Convenient Hours</h3>
+            <p>Open seven days a week, with evening hours Monday through Friday.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7b. OUR WORK — gallery of finished cuts (real shop photos)
+    ============================================================ -->
+    <section class="section work">
+      <div class="container">
+        <div class="section__head section__head--ornate">
+          <p class="eyebrow eyebrow--navy">Our Work</p>
+          <h2 class="section__title">Cuts From the Chair.</h2>
+          <p class="section__intro">A look at recent work from the shop &mdash; fades, tapers, and clean finishes done in-house.</p>
+        </div>
+        <ul class="work__grid" role="list">
+          <li class="work__item"><img src="assets/images/web/work-1.jpg" width="750" height="1000" loading="lazy" alt="Textured taper haircut with a natural finish"></li>
+          <li class="work__item"><img src="assets/images/web/work-2.jpg" width="750" height="1000" loading="lazy" alt="Blond crop with a clean skin fade and beard shape-up"></li>
+          <li class="work__item"><img src="assets/images/web/work-3.jpg" width="750" height="1000" loading="lazy" alt="Short textured crop with a sharp fade"></li>
+          <li class="work__item"><img src="assets/images/web/work-4.jpg" width="750" height="1000" loading="lazy" alt="Back view of a skin fade with a styled top"></li>
+          <li class="work__item"><img src="assets/images/web/work-5.jpg" width="750" height="1000" loading="lazy" alt="Layered cut with a tapered neckline"></li>
+          <li class="work__item"><img src="assets/images/web/work-6.jpg" width="750" height="1000" loading="lazy" alt="Slicked-back cut with a fade and full beard"></li>
+          <li class="work__item"><img src="assets/images/web/work-7.jpg" width="1000" height="750" loading="lazy" alt="High skin fade with a lined-up beard"></li>
+          <li class="work__item"><img src="assets/images/web/work-8.jpg" width="750" height="1000" loading="lazy" alt="Fresh cut and style on a young client"></li>
+          <li class="work__item"><img src="assets/images/web/work-9.jpg" width="1000" height="750" loading="lazy" alt="Slick side-part with a tapered fade"></li>
+          <li class="work__item"><img src="assets/images/web/work-10.jpg" width="750" height="1000" loading="lazy" alt="Textured crop with a clean mid fade"></li>
+          <li class="work__item"><img src="assets/images/web/work-11.jpg" width="750" height="1000" loading="lazy" alt="Blond textured cut with a skin fade and beard"></li>
+          <li class="work__item"><img src="assets/images/web/work-12.jpg" width="750" height="1000" loading="lazy" alt="Slicked-back cut with a fade"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. OPERATING HOURS
+         script.js highlights the current day (America/Edmonton).
+    ============================================================ -->
+    <section class="section hours" id="hours">
+      <div class="container hours__grid">
+        <div class="hours__intro">
+          <p class="eyebrow">Plan Your Visit</p>
+          <h2 class="section__title title-flourish">Open Seven Days a Week.</h2>
+          <p>Drop in or book ahead. We keep evening hours Monday through Friday to fit around the working week.</p>
+          <p class="hours__disclaimer">Hours may vary on statutory holidays. Please call ahead to confirm holiday hours.</p>
+          <div class="section__actions section__actions--left">
+            <a class="btn btn--outline btn--sm" href="tel:+15874902785">Call the Shop</a>
+            <!-- Google Maps directions with encoded address -->
+            <a class="btn btn--outline btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=7465%20101%20Ave%20NW%2C%20Edmonton%2C%20AB%20T6A%203Z5" target="_blank" rel="noopener noreferrer">Get Directions</a>
+            <!-- Booking placeholder (TBA) -->
+            <a class="btn btn--primary btn--sm" href="#booking-coming-soon" data-booking>Book Online</a>
+          </div>
+        </div>
+
+        <!-- hours__panel wrapper carries the decorative framing corners -->
+        <div class="hours__panel">
+          <table class="hours__table" id="hoursTable">
+            <caption class="visually-hidden">Weekly opening hours for Capilano Barbershop</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>9:30 AM – 6:30 PM</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>9:30 AM – 6:30 PM</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>9:30 AM – 6:30 PM</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>9:30 AM – 6:30 PM</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>9:30 AM – 6:30 PM</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>9:30 AM – 5:00 PM</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>11:00 AM – 5:00 PM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. LOCATION &amp; CONTACT
+    ============================================================ -->
+    <section class="section location">
+      <div class="container location__grid">
+        <div class="location__body">
+          <p class="eyebrow">Find Us</p>
+          <h2 class="section__title title-flourish">Easy to Find in Capilano.</h2>
+          <p>Visit Capilano Barbershop at 7465 101 Ave NW in Edmonton. Call ahead with any questions or use the directions link to plan your visit.</p>
+          <address class="location__address">
+            <strong>Capilano Barbershop</strong><br>
+            7465 101 Ave NW<br>
+            Edmonton, AB T6A 3Z5<br>
+            Canada<br>
+            Phone: <a href="tel:+15874902785">587-490-2785</a>
+          </address>
+          <div class="section__actions section__actions--left">
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=7465%20101%20Ave%20NW%2C%20Edmonton%2C%20AB%20T6A%203Z5" target="_blank" rel="noopener noreferrer">Get Directions</a>
+            <a class="btn btn--outline" href="tel:+15874902785">Call the Shop</a>
+          </div>
+        </div>
+        <!-- Storefront photo (privacy-conscious — no auto-loading tracking map). -->
+        <figure class="location__photo">
+          <img src="assets/images/web/storefront.jpg" width="1600" height="1200" loading="lazy"
+               alt="Exterior storefront of Capilano Barbershop at 7465 101 Ave NW, Edmonton">
+          <figcaption class="location__caption">
+            <span class="location__caption-title">Capilano &middot; Southeast Edmonton</span>
+            <span class="location__caption-addr">7465 101 Ave NW</span>
+          </figcaption>
+        </figure>
+      </div>
+      <!-- Ornamental section divider leading into the final call to action -->
+      <div class="container"><div class="section-ornament deco" aria-hidden="true"></div></div>
+    </section>
+
+    <!-- ============================================================
+         10. FINAL CTA
+    ============================================================ -->
+    <section class="cta">
+      <!-- Grand ornate section frame (logo-inspired) -->
+      <div class="section-frame deco" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <h2 class="cta__title">Ready for Your Next Cut?</h2>
+        <p class="cta__lead">Book your next appointment online in just a few taps. Have a question first? Give Capilano Barbershop a call and we&rsquo;ll help you find the right service.</p>
+        <div class="cta__actions">
+          <!-- Booking placeholder (TBA) -->
+          <a class="btn btn--primary btn--lg" href="#booking-coming-soon" data-booking>Book Online</a>
+          <a class="btn btn--gold-outline btn--lg" href="tel:+15874902785">Call 587-490-2785</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       11. FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <!-- Decorative scrollwork divider crowning the footer (logo-inspired) -->
+    <div class="footer-ornament deco" aria-hidden="true"></div>
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="site-footer__logo-plate">
+          <img src="assets/images/capilano-barbershop-logo.jpg" width="714" height="286"
+               loading="lazy" alt="Capilano Barbershop logo">
+        </span>
+        <p class="site-footer__brandname">Capilano Barbershop</p>
+        <p class="site-footer__blurb">Professional cuts, careful grooming, and dependable neighbourhood service in Capilano, Edmonton.</p>
+        <ul class="social" aria-label="Social media">
+          <!-- SOCIAL LINKS — replace href="#" with live URLs (TBA). When adding a live URL,
+               add target="_blank" rel="noopener noreferrer". Links are disabled until then. -->
+          <li><a class="social__link" href="#" aria-disabled="true" aria-label="Facebook (coming soon)" data-social>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.29-.04-1.28-.13-2.43-.13-2.4 0-4.04 1.47-4.04 4.16v2.32H7.9V14h2.32v8z"/></svg>
+            <span class="visually-hidden">Facebook</span></a></li>
+          <li><a class="social__link" href="#" aria-disabled="true" aria-label="Instagram (coming soon)" data-social>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></g></svg>
+            <span class="visually-hidden">Instagram</span></a></li>
+          <li><a class="social__link" href="#" aria-disabled="true" aria-label="TikTok (coming soon)" data-social>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M14 3c.3 2 1.7 3.6 3.7 3.9v2.5c-1.4 0-2.7-.4-3.7-1.1v5.9a5.2 5.2 0 11-5.2-5.2c.3 0 .6 0 .9.1v2.6a2.6 2.6 0 102.3 2.6V3z"/></svg>
+            <span class="visually-hidden">TikTok</span></a></li>
+          <li><a class="social__link" href="#" aria-disabled="true" aria-label="Google Business Profile (coming soon)" data-social>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.6 12.2c0-.7-.06-1.2-.18-1.8H12v3.3h5.4a4.6 4.6 0 01-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7z"/><path fill="currentColor" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 .95-3.4.95-2.6 0-4.8-1.75-5.6-4.1H3.1v2.6A10 10 0 0012 22z"/><path fill="currentColor" d="M6.4 13.95a6 6 0 010-3.9V7.45H3.1a10 10 0 000 9.1z"/><path fill="currentColor" d="M12 6.45c1.5 0 2.8.5 3.8 1.5l2.85-2.85A10 10 0 003.1 7.45l3.3 2.6C7.2 8.2 9.4 6.45 12 6.45z"/></svg>
+            <span class="visually-hidden">Google</span></a></li>
+        </ul>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Footer">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#hours">Hours</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <!-- Booking placeholder (TBA) -->
+          <li><a href="#booking-coming-soon" data-booking>Book Online</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__contact">
+        <h2 class="site-footer__heading">Visit</h2>
+        <address>
+          7465 101 Ave NW<br>
+          Edmonton, AB T6A 3Z5<br>
+          <a href="tel:+15874902785">587-490-2785</a>
+        </address>
+        <h2 class="site-footer__heading">Hours</h2>
+        <ul class="site-footer__hours">
+          <li><span>Mon – Fri</span><span>9:30 AM – 6:30 PM</span></li>
+          <li><span>Saturday</span><span>9:30 AM – 5:00 PM</span></li>
+          <li><span>Sunday</span><span>11:00 AM – 5:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bar">
+      <div class="container site-footer__bar-inner">
+        <!-- Year is set dynamically in script.js; static fallback for no-JS -->
+        <p>&copy; <span id="year">2026</span> Capilano Barbershop. All rights reserved.</p>
+        <p class="site-footer__made">Capilano · Edmonton, Alberta</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky action bar -->
+  <div class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn action-bar__btn--call" href="tel:+15874902785">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z"/></svg>
+    Call</a>
+    <!-- Booking placeholder (TBA) -->
+    <a class="action-bar__btn action-bar__btn--book" href="#booking-coming-soon" data-booking>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 3v3m10-3v3M4 8h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1z"/></svg>
+    Book Online</a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

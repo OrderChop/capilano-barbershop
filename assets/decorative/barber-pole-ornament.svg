@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 56" fill="none" aria-hidden="true" focusable="false">
+  <!-- Barber-pole mark echoing the central pole in the logo. -->
+  <defs><clipPath id="poleClip2"><rect x="7" y="11" width="8" height="34" rx="4"/></clipPath></defs>
+  <g clip-path="url(#poleClip2)">
+    <rect x="7" y="11" width="8" height="34" fill="#FFFFFF"/>
+    <g stroke-width="3.4">
+      <line x1="-2" y1="14" x2="11" y2="1" stroke="#F10104"/>
+      <line x1="2" y1="18" x2="15" y2="5" stroke="#03038A"/>
+      <line x1="-2" y1="26" x2="11" y2="13" stroke="#F10104"/>
+      <line x1="2" y1="30" x2="15" y2="17" stroke="#03038A"/>
+      <line x1="-2" y1="38" x2="11" y2="25" stroke="#F10104"/>
+      <line x1="2" y1="42" x2="15" y2="29" stroke="#03038A"/>
+      <line x1="-2" y1="50" x2="11" y2="37" stroke="#F10104"/>
+      <line x1="2" y1="54" x2="15" y2="41" stroke="#03038A"/>
+    </g>
+  </g>
+  <g stroke="#FED85E" stroke-width="1.5" fill="none">
+    <rect x="7" y="11" width="8" height="34" rx="4"/>
+    <rect x="5" y="6" width="12" height="6" rx="3"/>
+    <rect x="5" y="44" width="12" height="6" rx="3"/>
+    <circle cx="11" cy="3.5" r="1.6" fill="#FED85E" stroke="none"/>
+  </g>
+</svg>
