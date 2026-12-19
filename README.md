@@ -245,7 +245,6 @@ day is highlighted in the hours table with a red bar, bold text, and a "Today" l
 | Google Business URL | footer — `data-social` | TBA |
 | Website / canonical / OG URLs | `<head>` of both pages | Uses `capilanobarbershop.ca` placeholder — set real domain |
 | Contact form endpoint | `contact.html` form `action` | Not connected |
-| "Wax" price ($7) | services menu | PDF printed "$07"; confirm it is $7.00 |
 
 ---
 
@@ -256,7 +255,6 @@ day is highlighted in the hours table with a red bar, bold text, and a "Today" l
 - [ ] Add live social URLs and enable the footer icons.
 - [ ] Connect the contact form to a real handler.
 - [ ] Set the real domain in canonical + Open Graph tags (both pages).
-- [ ] Confirm the "Wax = $7" price with the shop.
 - [ ] Confirm holiday-hours messaging is acceptable.
 - [ ] Re-test open/closed status across a few days/times.
 - [ ] Run Lighthouse (performance / accessibility / SEO) and review.
